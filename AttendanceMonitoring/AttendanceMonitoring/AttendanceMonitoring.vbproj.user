@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Duplicated.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Announcements.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Homepage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InvalidID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Timeout.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TimeIn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

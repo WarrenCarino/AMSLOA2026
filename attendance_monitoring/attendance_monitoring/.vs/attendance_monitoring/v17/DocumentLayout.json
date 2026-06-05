@@ -1,0 +1,587 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\student.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\student.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\student.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\student.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\studentlistform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\dashboardform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\dashboardform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\modsmsauto.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\modsmsauto.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\modserial.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\modserial.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\settings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\settings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\settings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\settings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\logs.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\attendanceform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\logs.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\logs.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\studentlistform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\studentlistform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\general.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\general.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\login.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\dashboardform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\student.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\student.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\settings.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\settings.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\attendanceform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\attendanceform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\student.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\student.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\attendance_monitoring.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\announcementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\announcementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|c:\\users\\itm\\desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DFFA9D8D-AF0A-4FC8-897F-99BB583A3F60}|attendance_monitoring\\attendance_monitoring.vbproj|solutionrelative:attendance_monitoring\\announcementform.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\login.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.vb",
+              "RelativeToolTip": "attendance_monitoring\\login.vb",
+              "ViewState": "AgIAAFIBAAAAAAAAAAAuwI0BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-23T02:35:31.345Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Form1.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Form1.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Form1.vb",
+              "RelativeToolTip": "attendance_monitoring\\Form1.vb",
+              "ViewState": "AgIAACwMAAAAAAAAAAAswE8MAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-27T08:21:33.102Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Settings.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Settings.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Settings.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Settings.vb",
+              "RelativeToolTip": "attendance_monitoring\\Settings.vb",
+              "ViewState": "AgIAAP0GAAAAAAAAAAAAwDgHAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-12T00:47:46.775Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Settings.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Settings.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Settings.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Settings.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\Settings.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-12T00:14:42.418Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\login.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-23T01:48:05.277Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Student.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.vb",
+              "RelativeToolTip": "attendance_monitoring\\Student.vb",
+              "ViewState": "AgIAAEQCAAAAAAAAAAASwF8CAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-23T06:46:41.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "logs.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\logs.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.vb",
+              "RelativeToolTip": "attendance_monitoring\\logs.vb",
+              "ViewState": "AgIAANwAAAAAAAAAAAAqwPwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-19T01:58:05.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Student.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\Student.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-23T03:19:16.853Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "studentlistform.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\studentlistform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\studentlistform.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-24T05:15:40.165Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "modSerial.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\modSerial.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\modSerial.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\modSerial.vb",
+              "RelativeToolTip": "attendance_monitoring\\modSerial.vb",
+              "ViewState": "AgIAADcAAAAAAAAAAAAiwHUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-24T01:17:30.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dashboardform.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\dashboardform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.vb",
+              "RelativeToolTip": "attendance_monitoring\\dashboardform.vb",
+              "ViewState": "AgIAAHkEAAAAAAAAAAAQwMUEAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-27T10:33:51.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dashboardform.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\dashboardform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\dashboardform.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-27T10:33:17.124Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "modSMSAuto.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\modSMSAuto.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\modSMSAuto.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\modSMSAuto.vb",
+              "RelativeToolTip": "attendance_monitoring\\modSMSAuto.vb",
+              "ViewState": "AgIAABEBAAAAAAAAAAAAAFABAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-24T01:18:19.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Form1.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Form1.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Form1.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-30T08:01:39.595Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAgVAAAAAAAAAAAwwPgUAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-17T18:33:38.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "attendanceform.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\attendanceform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\attendanceform.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-09T00:44:03.824Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "studentlistform.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\studentlistform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.vb",
+              "RelativeToolTip": "attendance_monitoring\\studentlistform.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-24T05:16:58.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "logs.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\logs.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\logs.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-19T01:58:04.601Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "logs.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\logs.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\logs.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\logs.Designer.vb",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAIwM4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-25T07:30:16.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "studentlistform.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\studentlistform.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\studentlistform.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\studentlistform.Designer.vb",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAQwKYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-05T00:54:54.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "General.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\General.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\General.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\General.vb",
+              "RelativeToolTip": "attendance_monitoring\\General.vb",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAQwJIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-28T01:09:16.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "login.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\login.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\login.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\login.Designer.vb",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwGkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-23T05:19:33.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "dashboardform.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\dashboardform.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\dashboardform.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\dashboardform.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-06T02:56:23.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Student.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Student.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\Student.Designer.vb",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAQwC8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-24T00:42:31.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Form1.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\Form1.Designer.vb",
+              "ViewState": "AgIAAP8CAAAAAAAAAAAkwDwDAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-30T07:58:42.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Settings.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Settings.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Settings.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Settings.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\Settings.Designer.vb",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwGYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-12T00:20:04.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\My Project\\Application.Designer.vb",
+              "ViewState": "AgIAAAoAAAAAAAAAAAASwB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-23T03:16:27.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "attendanceform.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\attendanceform.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\attendanceform.Designer.vb",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAqwCABAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-09T00:44:11.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "attendanceform.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\attendanceform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendanceform.vb",
+              "RelativeToolTip": "attendance_monitoring\\attendanceform.vb",
+              "ViewState": "AgIAAAsEAAAAAAAAAAAgwHUEAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-09T00:44:32.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Student.resx",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.resx",
+              "RelativeDocumentMoniker": "attendance_monitoring\\Student.resx",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\Student.resx",
+              "RelativeToolTip": "attendance_monitoring\\Student.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-29T03:18:27.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "attendance_monitoring",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring.vbproj",
+              "RelativeDocumentMoniker": "attendance_monitoring\\attendance_monitoring.vbproj",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring.vbproj",
+              "RelativeToolTip": "attendance_monitoring\\attendance_monitoring.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-04-27T08:31:37.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAewAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-24T00:35:07.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "announcementform.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.Designer.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\announcementform.Designer.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.Designer.vb",
+              "RelativeToolTip": "attendance_monitoring\\announcementform.Designer.vb",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAiwBkBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-25T03:07:19.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "announcementform.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\announcementform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.vb [Design]",
+              "RelativeToolTip": "attendance_monitoring\\announcementform.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-23T02:15:51.533Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "announcementform.vb",
+              "DocumentMoniker": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.vb",
+              "RelativeDocumentMoniker": "attendance_monitoring\\announcementform.vb",
+              "ToolTip": "C:\\Users\\ITM\\Desktop\\attendance_monitoring\\attendance_monitoring\\attendance_monitoring\\announcementform.vb",
+              "RelativeToolTip": "attendance_monitoring\\announcementform.vb",
+              "ViewState": "AgIAAA0DAAAAAAAAAAAiwDQDAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-23T02:15:58.836Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

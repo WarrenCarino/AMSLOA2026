@@ -1,0 +1,679 @@
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\COBOT\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.sourcelink.json
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\STUDENT\Downloads\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\User\Downloads\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\Acer\Music\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\User\Music\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring (2) 1\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\User\Pictures\attendance_monitoring (2) 2\attendance_monitoring\attendance_monitoring (4)\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\ITM\Downloads\attendance_monitoringtoday\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\fritz\Downloads\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.exe
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.deps.json
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.runtimeconfig.json
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ClosedXML.Parser.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ExcelNumberFormat.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\RBush.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ReaLTaiizor.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\SixLabors.Fonts.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Packaging.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\System.IO.Ports.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.AssemblyReference.cache
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.announcementform.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.attendanceform.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dashboardform.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Form1.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.login.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.logs.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Resources.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Settings.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.Student.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.studentlistform.resources
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.GenerateResource.cache
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfoInputs.cache
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.AssemblyInfo.vb
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.vbproj.CoreCompileInputs.cache
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendan.55BA7043.Up2Date
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\refint\attendance_monitoring.dll
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.pdb
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\attendance_monitoring.genruntimeconfig.cache
+C:\Users\ITM\Desktop\attendance_monitoring\attendance_monitoring\attendance_monitoring\obj\Debug\net8.0-windows\ref\attendance_monitoring.dll
